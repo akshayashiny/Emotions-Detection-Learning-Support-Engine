@@ -208,11 +208,10 @@ The application displays:
 
 ## 👨‍💻 Developed By-
 
-### Team Members
+
 
 - **Akshaya Sugali**
-- **Rithika Sundari S**
-- **Pavan Eluri**
+
 
 🎓 **B.Tech in Computer Science and Engineering**
 
